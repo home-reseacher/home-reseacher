@@ -1,52 +1,52 @@
 # home-reseacher
 
 <div align="center">
-  <img src="assets/banner.svg" alt="home-reseacher — проекты, заметки, эксперименты" width="100%">
+  <img src="assets/banner.png" alt="home-reseacher — projects, notes, experiments" width="100%">
 </div>
 
 <br>
 
 <div align="center">
   <a href="https://ko-fi.com/bvv2001">
-    <img src="assets/co-fi-button.svg" alt="co-fi.com" width="260">
+    <img src="assets/ko-fi-button.svg" alt="ko-fi.com/bvv2001" width="260">
   </a>
 </div>
 
-## О репозитории
+## About
 
-Хаб проектов и рабочих материалов. В README собраны ссылки на разработки и форки, а в папках репозитория — заметки, наброски и всё, что не относится к конкретным проектам напрямую.
+A hub for my projects and working materials. This page links to my main repositories and forks; the folders hold notes, drafts, and anything that does not belong to a specific project.
 
-## Проекты
+## Projects
 
 ### [ffmpeg-Filter-Lab](https://github.com/home-reseacher/ffmpeg-Filter-Lab)
 
-Помощник для новичков и подкастеров: помогает на слух подобрать аудиофильтры ffmpeg и скопировать готовую цепочку фильтров.
+A learning helper for beginners and podcasters — not an editor. Audition ffmpeg audio filters by ear, then copy the resulting filter chain.
 
 `Python` · `ffmpeg`
 
 ### [musicplayer](https://github.com/home-reseacher/musicplayer)
 
-Аудиоплеер для всех форматов и носителей — воспроизводит файлы без защиты.
+An audio player for all formats and discs — plays unprotected audio files.
 
 `Python`
 
-## Форки и исследования
+## Forks & research
 
-| Репозиторий | Описание |
+| Repository | Description |
 | --- | --- |
-| [TeleDrive](https://github.com/home-reseacher/TeleDrive) | Личное облако на базе приватного Telegram-канала: Android, Windows, Linux, macOS. |
-| [Discogs-VINet](https://github.com/home-reseacher/Discogs-VINet) | Код обучения модели Discogs-VI для распознавания музыкальных версий. |
-| [spdlog](https://github.com/home-reseacher/spdlog) | Быстрая C++ библиотека логирования. |
-| [conda](https://github.com/home-reseacher/conda) | Кроссплатформенный менеджер пакетов и окружений. |
-| [cpulimit](https://github.com/home-reseacher/cpulimit) | Ограничение нагрузки CPU для процессов Linux. |
+| [TeleDrive](https://github.com/home-reseacher/TeleDrive) | Personal cloud drive built on a private Telegram channel: Android, Windows, Linux, and macOS, with auto backup, optional E2E encryption, file manager, and player. |
+| [Discogs-VINet](https://github.com/home-reseacher/Discogs-VINet) | Training code for Discogs-VI, a musical version identification model based on public editorial metadata (ISMIR 2024). |
+| [spdlog](https://github.com/home-reseacher/spdlog) | Fast C++ logging library. |
+| [conda](https://github.com/home-reseacher/conda) | Cross-platform package and environment manager for all major operating systems. |
+| [cpulimit](https://github.com/home-reseacher/cpulimit) | CPU usage limiter for Linux. |
 
-## Структура
+## Repository layout
 
-| Папка | Назначение |
+| Folder | Purpose |
 | --- | --- |
-| [`notes/`](notes/) | Заметки, инструкции, наработки |
-| [`misc/`](misc/) | Материалы, не относящиеся к проектам |
-| [`assets/`](assets/) | Оформление и изображения |
+| [`notes/`](notes/) | Notes, instructions, and work in progress |
+| [`misc/`](misc/) | Materials unrelated to specific projects |
+| [`assets/`](assets/) | Branding, images, and design files |
 
 ---
 
