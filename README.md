@@ -7,7 +7,7 @@
 <br>
 
 <div align="center">
-  <a href="https://co-fi.com">
+  <a href="https://ko-fi.com/bvv2001">
     <img src="assets/co-fi-button.svg" alt="co-fi.com" width="260">
   </a>
 </div>
